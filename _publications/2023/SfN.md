@@ -25,5 +25,5 @@ authors:
   - Gedi Luksys
 links:
   Abstract: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2023/Abstracts/Abstract-PDFs/SFN23_Abstracts-PDF-Posters_MON_AM.pdf#page=1146
-  Poster (Updated): /assets/images/docs/FENS2024.pdf
+  Poster (Updated at FENS): /assets/images/docs/FENS2024.pdf
 ---
